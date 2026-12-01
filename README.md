@@ -1,3 +1,14 @@
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=Surf-FED-Ft-MuseAi&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="Surf-FED-Ft-MuseAi banner" />
+# Surf-FED-Ft-MuseAi
+> Surf FED: minimal tabbed Electron browser with Chrome-style extension support (Manifest V2/V3).
+![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
+![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
+![FedPromptly](https://img.shields.io/badge/FedPromptly-fedpromptly.com-ff7a59?style=flat-square)
+</div>
+
+---
+
 <img width="1281" height="697" alt="Screenshot 2026-10-31 170913" src="https://github.com/user-attachments/assets/481fa5e0-1ef6-458b-940c-d19ed1fb5cf4" />
 
 [README.md](https://github.com/user-attachments/files/31333509/README.md)
