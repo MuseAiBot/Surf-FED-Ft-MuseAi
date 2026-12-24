@@ -4,7 +4,7 @@
 
 # Surf-FED-Ft-MuseAi
 
-![Surf-FED-Ft-MuseAi](assets/hero.svg)
+
 > Surf FED: minimal tabbed Electron browser with Chrome-style extension support (Manifest V2/V3).
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
